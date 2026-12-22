@@ -1,0 +1,29 @@
+---
+title: Middle Corridor and Caucasus Truck Freight Estimates
+homepage: https://github.com/ultratechai/middle-corridor-truck-routes
+category: Transportation
+description: Open dataset of 23 road freight routes across the South Caucasus, Turkiye, Central Asia (including the Caspian ferry) and Eastern Europe. For each route - road and sea distance, number and names of border crossings, transit days and an indicative EUR price range for a full tent truck. Planning estimates, not quotes. CSV and JSON, no account needed.
+version: 1
+keywords: freight,trucking,logistics,Middle Corridor,Caucasus,Central Asia,Azerbaijan,Georgia,Turkiye,road transport,open data
+image:
+temporal: 2026-present
+spatial: South Caucasus, Turkiye, Central Asia, Eastern Europe
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/ultratechai/middle-corridor-truck-routes#readme
+language: en
+license: CC-BY-4.0
+publisher: LoadExport (UltraTechAI OU)
+organization:
+  - name: LoadExport
+    web: https://loadexport.com
+issued_time: 2026-12-22
+sources:
+  - name: Routes (CSV)
+    access_url: https://raw.githubusercontent.com/ultratechai/middle-corridor-truck-routes/main/routes.csv
+  - name: Routes (JSON)
+    access_url: https://raw.githubusercontent.com/ultratechai/middle-corridor-truck-routes/main/routes.json
+references:
